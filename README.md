@@ -26,6 +26,7 @@ The `vercel.json` file rewrites `/topics/:topic` to the app shell so clean topic
 - `src/feedService.js` fetches configured public RSS/Atom feeds and caches results for 12 minutes.
 - `server.js` runs the same API locally.
 - `api/` contains Vercel serverless functions.
+- `public/assets/client.js` contains the browser app.
 - `src/sources.js` stores source metadata: perspective, ideology, ownership, country, reliability, and feed URL.
 - The frontend groups articles by perspective and lets users filter by search, topic, and source perspective.
 
