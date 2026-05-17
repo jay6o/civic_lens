@@ -1,6 +1,8 @@
 import { SOURCES } from "./sources.js";
 
 const CACHE_TTL_MS = 1000 * 60 * 12;
+const FEED_TIMEOUT_MS = Number(process.env.FEED_TIMEOUT_MS || 3500);
+const MAX_ARTICLES = Number(process.env.MAX_ARTICLES || 180);
 
 let feedCache = {
   fetchedAt: 0,
@@ -33,7 +35,7 @@ export async function getArticlePayload(forceRefresh = false) {
 
   const unique = dedupeArticles(articles)
     .sort((a, b) => new Date(b.publishedAt || 0) - new Date(a.publishedAt || 0))
-    .slice(0, 220);
+    .slice(0, MAX_ARTICLES);
 
   feedCache = {
     fetchedAt: now,
@@ -54,7 +56,7 @@ export function getSourcesPayload() {
 
 async function fetchSource(source) {
   const controller = new AbortController();
-  const timeout = setTimeout(() => controller.abort(), 9000);
+  const timeout = setTimeout(() => controller.abort(), FEED_TIMEOUT_MS);
 
   try {
     const response = await fetch(source.feedUrl, {
@@ -81,7 +83,7 @@ async function fetchSource(source) {
       articles: [],
       error: {
         source: source.name,
-        message: error.name === "AbortError" ? "Request timed out" : error.message
+        message: error.name === "AbortError" ? `Request timed out after ${FEED_TIMEOUT_MS}ms` : error.message
       }
     };
   } finally {

@@ -5,7 +5,7 @@
   "description": "Civic Lens compares major news coverage by topic, source perspective, ownership, and editorial lens.",
   "type": "module",
   "scripts": {
-    "build": "node scripts/generate-seo-pages.js && node --check server.js && node --check public/app.js && node --check public/topics.js && node --check src/feedService.js && node --check api/articles.js && node --check api/sources.js",
+    "build": "node scripts/generate-seo-pages.js && node --check server.js && node --check public/app.js && node --check src/topics.js && node --check src/feedService.js && node --check api/articles.js && node --check api/sources.js",
     "dev": "node server.js",
     "start": "NODE_ENV=production node server.js"
   },
