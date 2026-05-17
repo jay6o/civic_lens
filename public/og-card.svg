@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="Civic Lens social preview">
+  <rect width="1200" height="630" fill="#f4f2ed"/>
+  <rect x="62" y="62" width="1076" height="506" rx="26" fill="#fffdf8" stroke="#d8ddd7"/>
+  <circle cx="154" cy="150" r="45" fill="#2f4f45"/>
+  <circle cx="154" cy="150" r="24" fill="#fffdf8"/>
+  <circle cx="154" cy="150" r="10" fill="#577568"/>
+  <text x="230" y="145" fill="#1f2523" font-family="Inter, Arial, sans-serif" font-size="54" font-weight="800">Civic Lens</text>
+  <text x="230" y="196" fill="#577568" font-family="Inter, Arial, sans-serif" font-size="26" font-weight="700">Compare news coverage by perspective</text>
+  <text x="96" y="310" fill="#1f2523" font-family="Inter, Arial, sans-serif" font-size="58" font-weight="800">See the story from more than one side.</text>
+  <text x="96" y="370" fill="#68736f" font-family="Inter, Arial, sans-serif" font-size="28">War, geopolitics, US politics, economy, and energy grouped by</text>
+  <text x="96" y="410" fill="#68736f" font-family="Inter, Arial, sans-serif" font-size="28">source ownership, editorial lens, and political perspective.</text>
+  <rect x="96" y="474" width="214" height="52" rx="26" fill="#577568"/>
+  <text x="124" y="508" fill="#fffdf8" font-family="Inter, Arial, sans-serif" font-size="21" font-weight="800">Topic-first reading</text>
+  <rect x="332" y="474" width="250" height="52" rx="26" fill="#f6edd9" stroke="#d7cfbd"/>
+  <text x="360" y="508" fill="#684f1f" font-family="Inter, Arial, sans-serif" font-size="21" font-weight="800">Perspective columns</text>
+  <rect x="604" y="474" width="238" height="52" rx="26" fill="#e7edf1" stroke="#c8d4dd"/>
+  <text x="632" y="508" fill="#486b8f" font-family="Inter, Arial, sans-serif" font-size="21" font-weight="800">Live source feeds</text>
+</svg>

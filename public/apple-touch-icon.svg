@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180" role="img" aria-label="Civic Lens">
+  <rect width="180" height="180" rx="38" fill="#2f4f45"/>
+  <circle cx="90" cy="90" r="52" fill="#fffdf8"/>
+  <circle cx="90" cy="90" r="22" fill="#577568"/>
+  <path d="M32 90c24-38 92-38 116 0-24 38-92 38-116 0Z" fill="none" stroke="#e7dac2" stroke-width="14" stroke-linecap="round"/>
+</svg>

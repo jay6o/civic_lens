@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>US Politics News by Perspective | Civic Lens</title>
+    <meta name="description" content="Congress, elections, courts, executive power, immigration, civil rights, and party coalitions. Compare live coverage by source perspective, ownership, and editorial lens." />
+    <meta name="application-name" content="Civic Lens" />
+    <meta name="author" content="Civic Lens" />
+    <meta name="theme-color" content="#577568" />
+    <meta name="color-scheme" content="light" />
+    <meta
+      name="keywords"
+      content="news bias, media bias, political news, geopolitics, war news, US politics, Israel Gaza news, Ukraine Russia news, oil news, economy news"
+    />
+    <meta name="robots" content="index,follow,max-image-preview:large" />
+    <link rel="canonical" href="https://civic-lens.vercel.app/topics/us-politics" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.svg" />
+
+    <meta property="og:site_name" content="Civic Lens" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="US Politics News by Perspective | Civic Lens" />
+    <meta property="og:description" content="Congress, elections, courts, executive power, immigration, civil rights, and party coalitions. Compare live coverage by source perspective, ownership, and editorial lens." />
+    <meta property="og:url" content="https://civic-lens.vercel.app/topics/us-politics" />
+    <meta property="og:image" content="https://civic-lens.vercel.app/og-card.svg" />
+    <meta property="og:image:alt" content="Civic Lens topic cards and perspective columns" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="US Politics News by Perspective | Civic Lens" />
+    <meta name="twitter:description" content="Congress, elections, courts, executive power, immigration, civil rights, and party coalitions. Compare live coverage by source perspective, ownership, and editorial lens." />
+    <meta name="twitter:image" content="https://civic-lens.vercel.app/og-card.svg" />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "Civic Lens",
+        "applicationCategory": "NewsApplication",
+        "operatingSystem": "Any",
+        "url": "https://civic-lens.vercel.app/",
+        "description": "Civic Lens groups live coverage by source perspective, ownership, and editorial lens so readers can compare framing across major outlets.",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        }
+      }
+    </script>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div>
+        <a id="homeLink" class="home-link" href="/" data-route>
+          <span class="brand-mark" aria-hidden="true"></span>
+          Civic Lens
+        </a>
+        <p class="eyebrow" id="pageEyebrow">Power coverage by perspective</p>
+        <h1 id="pageTitle">US Politics</h1>
+      </div>
+      <button id="refreshButton" class="icon-button" aria-label="Refresh feeds" title="Refresh feeds">
+        <span aria-hidden="true">↻</span>
+      </button>
+    </header>
+
+    <main>
+      <section id="homeView" class="home-view">
+        <div class="intro-row">
+          <div>
+            <strong id="articleCount">Loading feeds...</strong>
+            <span id="lastUpdated"></span>
+          </div>
+          <p>
+            Compare coverage by source perspective, ownership, and political lens. Labels are editorial
+            context, not a verdict on truth.
+          </p>
+        </div>
+        <section id="topicGrid" class="topic-grid" aria-label="Topics"></section>
+      </section>
+
+      <section id="topicView" class="topic-view" hidden>
+        <nav class="crumbs" aria-label="Breadcrumb">
+          <a href="/" data-route>All topics</a>
+          <span id="currentTopicCrumb"></span>
+        </nav>
+
+        <section class="control-band" aria-label="Filters">
+          <div class="control-group">
+            <label for="searchInput">Search within topic</label>
+            <input id="searchInput" type="search" placeholder="country, leader, bill, company..." />
+          </div>
+          <div class="control-group">
+            <label for="perspectiveFilter">Perspective</label>
+            <select id="perspectiveFilter">
+              <option value="All">All perspectives</option>
+            </select>
+          </div>
+        </section>
+
+        <section class="status-band">
+          <div>
+            <strong id="topicArticleCount">Loading feeds...</strong>
+            <span id="topicLastUpdated"></span>
+          </div>
+          <p id="topicDescription"></p>
+        </section>
+
+        <section id="briefing" class="briefing-grid" aria-live="polite"></section>
+      </section>
+    </main>
+
+    <template id="topicTemplate">
+      <a class="topic-card">
+        <span class="topic-kicker"></span>
+        <h2></h2>
+        <p></p>
+        <div class="topic-footer">
+          <strong></strong>
+          <span>Open coverage</span>
+        </div>
+      </a>
+    </template>
+
+    <template id="columnTemplate">
+      <section class="perspective-column">
+        <div class="column-heading">
+          <h2></h2>
+          <span></span>
+        </div>
+        <div class="article-list"></div>
+      </section>
+    </template>
+
+    <template id="articleTemplate">
+      <article class="article-card">
+        <div class="article-meta">
+          <span class="source"></span>
+          <time></time>
+        </div>
+        <h3><a target="_blank" rel="noopener noreferrer"></a></h3>
+        <p class="summary"></p>
+        <div class="tag-row"></div>
+        <dl class="source-context">
+          <div>
+            <dt>Belief lens</dt>
+            <dd class="ideology"></dd>
+          </div>
+          <div>
+            <dt>Ownership</dt>
+            <dd class="ownership"></dd>
+          </div>
+        </dl>
+      </article>
+    </template>
+
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>
