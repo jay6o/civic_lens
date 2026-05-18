@@ -21,6 +21,8 @@ Open http://localhost:5174.
 
 The `vercel.json` file rewrites `/topics/:topic` to the app shell so clean topic URLs work after refresh.
 
+Enable **Web Analytics** in the Vercel project dashboard after deployment. The app includes the Vercel analytics script in `public/index.html`, and generated topic pages inherit it during `npm run build`.
+
 ## How It Works
 
 - `src/feedService.js` fetches configured public RSS/Atom feeds and caches results for 12 minutes.
